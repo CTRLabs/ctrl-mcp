@@ -4,6 +4,8 @@
 
 # ctrl-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ctrlabs-ctrl-mcp-1ea4dc95/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ctrlabs-ctrl-mcp-1ea4dc95)
+
 > the mcp for on-chain automation. sign once, agent does the rest, forever.
 
 ctrl is workflow automation for on-chain actions on base. you compose **trigger → action → condition** graphs in plain english, sign one batch to deploy a vault + spending caps, and a keeper runs your workflow under those caps forever.
